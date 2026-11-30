@@ -1,4 +1,5 @@
 import * as sinon from 'sinon';
+import * as pkg from '../package.json';
 import * as main from '../src/main';
 import * as runner from '../src/runner';
 import {messages, messagesFormatter} from '../src/messages';
@@ -98,7 +99,7 @@ describe('main', () => {
             process.argv = ['node', 'parasoft-findings-bitbucket', '--version'];
             main.run();
 
-            sinon.assert.calledWith(log, '1.0.0');
+            sinon.assert.calledWith(log, pkg.version);
             sinon.assert.calledWith(exit, 0);
         });
 

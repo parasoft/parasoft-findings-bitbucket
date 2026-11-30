@@ -1,6 +1,6 @@
 {
   "name": "parasoft-findings-bitbucket",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A CLI tool to read Parasoft static analysis reports and upload results to Bitbucket.",
   "main": "lib/main.js",
   "files": [
